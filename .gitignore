@@ -1,0 +1,30 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+.vs/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.pdb
+*.mdb
+
+# Builds and signing - never commit these
+*.apk
+*.aab
+*.unitypackage
+*.keystore
+*.jks
+
+# Player save backups (contain player progress)
+YEDEKLER/
+
+# OS
+.DS_Store
+Thumbs.db
